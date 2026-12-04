@@ -116,3 +116,9 @@ Cada mudança entra por pull request, com os testes do CI verdes, e o merge é f
 
 Dárlley Alves de Almeida — RGM 42298415 — darlley1997@gmail.com
 Docente: Cristiano S. Negrão — Análise e Projeto de Sistemas II
+
+## Direitos autorais
+
+© 2026 Dárlley Alves de Almeida. Todos os direitos reservados.
+
+O código está público para consulta e avaliação. Copiar, reaproveitar ou publicar este projeto, no todo ou em parte, depende de autorização do autor.
